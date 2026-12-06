@@ -1,0 +1,30 @@
+name: Runtime / patcher problem
+description: The patcher refuses your IPA, the game does not start, a crash without mods, or a menu problem of the runtime itself.
+title: "[runtime] <what happens>"
+labels: ["runtime"]
+body:
+  - type: markdown
+    attributes:
+      value: For one mod that does not work, use **A mod does not work** instead. Never attach your IPA or game files.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what you did
+    validations:
+      required: true
+  - type: textarea
+    id: receipt
+    attributes:
+      label: Patcher output and receipt
+      description: The patcher's last lines and the `<output>.receipt.json` it wrote (it holds file hashes and the release, no personal data).
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log
+      description: If the game starts, Mods page › select any mod › LOGS (top right), then attach the IsaacLua-Logs-*.zip from Files › Isaac.
+  - type: input
+    id: device
+    attributes:
+      label: Device, iOS version, signing tool and runtime release
+    validations:
+      required: true

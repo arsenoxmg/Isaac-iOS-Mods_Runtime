@@ -1,0 +1,60 @@
+name: A mod does not work
+description: One PC mod that does not quite work on the iOS runtime. One mod per ticket.
+title: "[mod] <Workshop id> <mod name>: <what happens>"
+labels: ["mod-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! First check `KNOWN-MOD-ISSUES.md` (in the patcher folder): if the problem is listed under **Known on iOS**, it is already tracked.
+        On the in-game Mods page, the mod's page shows its Workshop id, any **Conflict** with another ON mod, and PC menu files the runtime left out.
+        Never attach your IPA or game files.
+  - type: input
+    id: workshop_id
+    attributes:
+      label: Workshop id
+      description: The number in the mod's Steam Workshop address (…?id=1234567890), on its Mods page, or `<id>` in its metadata.xml.
+      placeholder: "1234567890"
+    validations:
+      required: true
+  - type: input
+    id: mod_name
+    attributes:
+      label: Mod name and version
+      description: As in the mod's metadata.xml.
+      placeholder: "Example Mod 1.2"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what should happen
+      description: One or two sentences, plus the steps to see it.
+    validations:
+      required: true
+  - type: dropdown
+    id: alone
+    attributes:
+      label: Does it happen with this mod alone (other mods OFF, game restarted)?
+      options: ["Yes, alone too", "Only together with other mods (name them below)", "Not tried"]
+    validations:
+      required: true
+  - type: textarea
+    id: others
+    attributes:
+      label: Other mods that are ON
+      description: Optional. Workshop ids or names.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log
+      description: Mods page › select the mod › LOGS (top right). Attach the IsaacLua-Logs-*.zip from Files › Isaac (drag it here) or paste the copied digest. It holds game and mod state only, with no saves and no Apple ID.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device, iOS version and runtime release
+      placeholder: "iPhone 15, iOS 18.1, 1.0-RC1"
+    validations:
+      required: true
