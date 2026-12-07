@@ -6,6 +6,7 @@ or in its releases: you patch the game you bought and add the mods you choose.
 
 - **What works:** [STATUS.md](STATUS.md) (one page).
 - **Mods already checked:** [KNOWN-MOD-ISSUES.md](KNOWN-MOD-ISSUES.md).
+- **Getting mods** (with or without Steam) and putting them on the iPhone: [GETTING-MODS.md](GETTING-MODS.md).
 - **Get it:** the patcher zip under **Releases** (each release lists its SHA-256). Directions are inside the zip.
 - **A mod does not work?** [REPORT-A-MOD.md](REPORT-A-MOD.md), then **Issues › New issue**. One mod per ticket, with its
   Workshop id and the log zip.
